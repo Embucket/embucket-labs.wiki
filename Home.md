@@ -1,1 +1,1 @@
- * [Project structure](Project-structure.md)
+ * [[Project structure]]
