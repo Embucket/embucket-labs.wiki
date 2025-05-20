@@ -1,1 +1,1 @@
-Welcome to the embucket wiki!
+ * [Project structure](Project-structure.md)
